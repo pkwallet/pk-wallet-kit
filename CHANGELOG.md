@@ -29,3 +29,7 @@ This build is signed with a new `PK Collection Local` key (the previous private 
 lost during the 2026-12-23 signing-key rotation), so devices running the earlier repack
 must uninstall once before installing. Same package name, same version, same DN — only
 the certificate digest differs.
+
+`jcb.apk` refreshed again in the same release: the bind chip never re-attached after
+1.2.48 renamed the host activity, so it now hooks `Activity.onResume` and only shows
+when the resumed screen actually carries `HomeFragment`. No other behaviour changes.
